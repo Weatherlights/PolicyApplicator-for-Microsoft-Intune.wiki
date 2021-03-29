@@ -9,9 +9,9 @@ To get started converting a configuration you should obtain the ConversionScript
 ### Content of the ConversionScripts Archive
 Within the conversion scripts archive you find scripts that you can use to capture different file types:
 * <strong><a href="https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/wiki/Convert-iniToOMACSVTemplate.ps1-Usage">Convert-iniToOMACSVTemplate.ps1</a></strong>: This script can be used to capture ini files.
-* <strong>Convert-ListToOMACSVTemplate.ps1</strong>: This script can be used to capture list files.
-* <strong>Convert-XmlToOMACSVTemplate.ps1</strong>: This script can be used to capture xml files.
+* <strong><a href="https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/wiki/Convert-ListToOMACSVTemplate.ps1-Usage">Convert-ListToOMACSVTemplate.ps1</a></strong>: This script can be used to capture list files.
+* <strong><a href="https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/wiki/Convert-XmlToOMACSVTemplate.ps1-Usage">Convert-XmlToOMACSVTemplate.ps1</a></strong>: This script can be used to capture xml files.
 * <strong>Convert-simpleRegToOMACSVTemplate.ps1</strong>: This script can be used to capture a registry to structure.
 
 Besides the conversion scripts there is also:
-* <strong>Invoke-CSVToIntuneUpload.ps1</strong>: This script can be use to upload the output from one of the scripts above to Microsoft Intune.
+* <strong><a href="https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/wiki/Invoke-CSVToIntuneUpload.ps1-usage">Invoke-CSVToIntuneUpload.ps1</a></strong>: This script can be use to upload the output from one of the scripts above to Microsoft Intune.
