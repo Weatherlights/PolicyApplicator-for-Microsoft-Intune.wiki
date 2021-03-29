@@ -48,6 +48,6 @@ The <strong>Convert-iniToOMACSVTemplate.ps1</strong> can be used to create an In
 <td>OutputFilePath</td>
 <td>String</td>
 <td>This is where the Intune configuration profile gets saved as a csv file. You can upload this file to Intune using the Invoke-CSVToIntuneUpload.ps1 script.</td>
-<td>Replace</td>
+<td>c:\PolicyApplicator\vlcrc_production.csv</td>
 </tr>
 </table>
