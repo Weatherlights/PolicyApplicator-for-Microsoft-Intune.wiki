@@ -17,4 +17,8 @@ Besides the conversion scripts there is also:
 * <strong><a href="https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/wiki/Invoke-CSVToIntuneUpload.ps1-usage">Invoke-CSVToIntuneUpload.ps1</a></strong>: This script can be use to upload the output from one of the scripts above to Microsoft Intune.
 
 ## How to proceed
-Once you downloaded and extracted the scripts you are all set. You can now start a powershell window and run one of the Convert-*-Scripts to create an ADMX backed Intune configuration profile as a csv file. Once that file is created you can use the <a href="https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/wiki/Invoke-CSVToIntuneUpload.ps1-usage">Invoke-CSVToIntuneUpload.ps1</a>-Skript to create an Intune custom profile from it.
+Once you downloaded and extracted the scripts you are all set.
+
+You can now start a powershell window and run one of the Convert-*-Scripts to create an ADMX backed Intune configuration profile as a csv file.
+
+Once a csv file is created you can use the <a href="https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/wiki/Invoke-CSVToIntuneUpload.ps1-usage">Invoke-CSVToIntuneUpload.ps1</a>-script to create an Intune custom profile from it.
