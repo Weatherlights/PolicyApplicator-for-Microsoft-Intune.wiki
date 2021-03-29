@@ -1,4 +1,3 @@
-## About this script
 This script can be used to upload the output of a conversion script to Microsoft Intune. This process will create a ready to use Intune configuration profile.
 ### Parameter
 <table>
