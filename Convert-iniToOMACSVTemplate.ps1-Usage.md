@@ -51,3 +51,18 @@ The <strong>Convert-iniToOMACSVTemplate.ps1</strong> can be used to create an In
 <td>c:\PolicyApplicator\vlcrc_production.csv</td>
 </tr>
 </table>
+
+### Format of the input file
+This script works on all kind of ini files that are written in the following format:
+
+<pre>NoSectionKey=Value1
+
+[Section1]
+Section1Key1=Value2
+Section1Key2=Value3
+
+[Section2]
+Section2Value1=Value4
+</pre>
+
+The files does not need to define sections. In this case everything is treated like the NoSectionKey.
