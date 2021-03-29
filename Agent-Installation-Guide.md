@@ -1,4 +1,6 @@
-This short guide will show you how to deploy the PolicyApplicator Agent.
+The PolicyApplicator Agent is used on the target system to apply the ADMX backed configuration profile to the specified file. You need the Agent to modify ini-, xml- and list files. If you only configure registry settings you do not need the agent.
+
+This guide will give you a short overview how to deploy the agent.
 
 ## Get the Agent
 
