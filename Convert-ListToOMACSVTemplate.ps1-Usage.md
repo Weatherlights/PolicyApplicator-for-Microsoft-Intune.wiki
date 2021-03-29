@@ -1,4 +1,3 @@
-## About this script
 The <strong>Convert-iniToOMACSVTemplate.ps1</strong> can be used to create an Intune configuration profile from a given ini file.
 ### Parameter
 <table>
