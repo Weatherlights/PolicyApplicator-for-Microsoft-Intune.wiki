@@ -1,4 +1,5 @@
-The <strong>Convert-ListToOMACSVTemplate.ps1</strong> can be used to create an Intune configuration profile from a given list file.
+This script can be used to capture a list file to an Intune ADMX backed profile. The output can be uploaded using the <a href="https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/wiki/Invoke-CSVToIntuneUpload.ps1-usage">Invoke-CSVToIntuneUpload.ps1</a> script.
+
 ### Parameter
 <table>
 <tr>
