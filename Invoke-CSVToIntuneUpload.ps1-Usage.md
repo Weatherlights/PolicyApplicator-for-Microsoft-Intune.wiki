@@ -22,7 +22,7 @@ This script can be used to upload the output of a conversion script to Microsoft
 <tr>
 <td>AdminConsent</td>
 <td>switch</td>
-<td>You can supply this switch if you want to connect to Intune with an Admin Consent prompt.</td>
+<td>You can supply this switch if you want to connect to Intune with an Admin Consent prompt (You should do this at least once if you did not approve the <a href="https://www.powershellgallery.com/packages/Microsoft.Graph.Intune">Microsoft.Graph.Intune</a> to your tenant yet).</td>
 <td></td>
 </tr>
 </table>
