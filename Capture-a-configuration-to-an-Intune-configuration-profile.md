@@ -19,6 +19,6 @@ Besides the conversion scripts there is also:
 ## How to proceed
 Once you downloaded and extracted the scripts you are all set.
 
-You can now start a powershell window and run one of the Convert-*-Scripts to create an ADMX backed Intune configuration profile as a csv file.
+You can now start a powershell window and run one of the Convert-*-scripts to create an ADMX backed Intune configuration profile as a csv file.
 
 Once a csv file is created you can use the <a href="https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/wiki/Invoke-CSVToIntuneUpload.ps1-usage">Invoke-CSVToIntuneUpload.ps1</a>-script to create an Intune custom profile from it.
