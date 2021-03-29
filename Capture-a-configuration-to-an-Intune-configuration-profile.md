@@ -8,7 +8,7 @@ Currently you can convert the following configurations:
 To get started converting a configuration you should obtain the ConversionScripts from the <a href="https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/releases">release page</a>. Unzip the ConversionScripts.zip file into a folder of your choice. You should leave the created folder structure in place so dependencies get resolved.
 ### Content of the ConversionScripts Archive
 Within the conversion scripts archive you find scripts that you can use to capture different file types:
-* <strong>Convert-iniToOMACSVTemplate.ps1</strong>: This script can be used to capture ini files.
+* <strong><a href="https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/wiki/Convert-iniToOMACSVTemplate.ps1-Usage">Convert-iniToOMACSVTemplate.ps1</a></strong>: This script can be used to capture ini files.
 * <strong>Convert-ListToOMACSVTemplate.ps1</strong>: This script can be used to capture list files.
 * <strong>Convert-XmlToOMACSVTemplate.ps1</strong>: This script can be used to capture xml files.
 * <strong>Convert-simpleRegToOMACSVTemplate.ps1</strong>: This script can be used to capture a registry to structure.
