@@ -13,31 +13,31 @@ This script can be used to capture an xml configuration to an Intune ADMX backed
 <td>FilePath</td>
 <td>string</td>
 <td>Specify the path to the file you want to capture.</td>
-<td>c:\Users\MyUser\Appdata\Roaming\vlc\vlcrc</td>
+<td>c:\Programdata\Cisco\Cisco AnyConnect Secure Mobility Client\Profile\MyProfile.xml</td>
 </tr>
 <tr>
 <td>PathOnTargetSystem</td>
 <td>string</td>
 <td>This is the path to the file on the target system. You may use envoirenment variables here in the way you use them in the cmd (So with a %-sign the beginning and at the end.</td>
-<td>%APPDATA%\vlc\vlcrc</td>
+<td>%PROGRAMDATA%\Cisco\Cisco AnyConnect Secure Mobility Client\Profile\MyProfile.xml</td>
 </tr>
 <tr>
 <td>AppName</td>
 <td>string</td>
 <td>This is the name of your app. This is used in the backend to generate the OMA-URIs and names in Intune. With AppPolicyName together this value should be unique.</td>
-<td>VLC media player</td>
+<td>Cisco Anyconnect</td>
 </tr>
 <tr>
 <td>AppPolicyName</td>
 <td>string</td>
 <td>This is the name of your your policy (so for example the file you capture). This is used in the backend to generate the OMA-URIs and names in Intune. With AppName together this value should be unique.</td>
-<td>vlcrc</td>
+<td>MyProfile</td>
 </tr>
 <tr>
 <td>Context</td>
 <td>User or Machine</td>
 <td>This specified in which context the configuration gets applied. Use user to make the configuration user dependent and system for system wide configuration.</td>
-<td>User</td>
+<td>Machine</td>
 </tr>
 <tr>
 <td>Operation</td>
@@ -49,6 +49,6 @@ This script can be used to capture an xml configuration to an Intune ADMX backed
 <td>OutputFilePath</td>
 <td>String</td>
 <td>This is where the Intune configuration profile gets saved as a csv file. You can upload this file to Intune using the <a href="https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/wiki/Invoke-CSVToIntuneUpload.ps1-usage">Invoke-CSVToIntuneUpload.ps1</a> script.</td>
-<td>c:\PolicyApplicator\vlcrc_production.csv</td>
+<td>c:\PolicyApplicator\anyconnect_myprofile_production.csv</td>
 </tr>
 </table>
