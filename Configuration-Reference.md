@@ -63,6 +63,12 @@ This path would resolve in a JSON file like follows:
 
 So you provide object references with a quotation and array references as integers and each element of the array is one node within the document.
 
+#### Datatype
+
+With the DataType you can set as what datatype your value should be written from the registry to the json file. You can use:
+* Boolean: For true and false values.
+* Int32: For whole digits.
+* String: For text.
 
 ### XML configurations
 #### operation
