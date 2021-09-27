@@ -48,9 +48,15 @@ This path would resolve in a JSON file like follows:
 
 `{
  "MyObject" :  [ 
-                { **"Value1.1" : "This would be resolved"**, "Value1.2" : "This would not be resolved" },
-                { "Value2" : "This would not be resolved" }
-               ]
+                {
+                  "Value1.1" : "This would be resolved",
+                  "Value1.2" : "This would not be resolved"
+                },
+                {
+                  "Value2" : "This would not be resolved"
+                }
+               ],
+ "AnotherObject" : "This would not be resolved"
 }`
 
 So you provide object references with a quotation and array references as integers and each element of the array is one node within the document.
