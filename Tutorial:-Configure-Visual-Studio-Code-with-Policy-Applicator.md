@@ -20,6 +20,7 @@ Next search for the settings file of Visual Studio Code which is located usually
 Open the file and review the content and see if it fits what you configured in the the first step 1.1.
 
 ![settings.json content](https://raw.githubusercontent.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/main/Documentation/Img/Tutorial%20Visual%20Studio%20Code/4%20-%20Content.png)
+
 If the file looks fine note the path to the file.
 
 # 2. Convert the Settings
