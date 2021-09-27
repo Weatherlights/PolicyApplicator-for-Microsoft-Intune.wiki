@@ -39,11 +39,11 @@ like in the following screenshot:
 ![Convert-JSonToOMACSVTEmplate.ps1 sample run](https://raw.githubusercontent.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/main/Documentation/Img/Tutorial%20Visual%20Studio%20Code/6%20Convert.png)
 
 ## 2.3 Upload the generated file
-Now you csv file that was generated in step 2.2 is ready to be uploaded to Microsoft Intune. For this we use the **Invoke-CSVToIntuneUpload.ps1** and run it as followed:
+Now your generated profile file from step 2.2 is ready to be uploaded to Microsoft Intune. For this we use the extracted [Invoke-CSVToIntuneUpload.ps1](https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/wiki/Invoke-CSVToIntuneUpload.ps1-Usage) script and run it as followed:
 
 `.\Invoke-CSVToIntuneUpload.ps1 -FilePath "<PATH TO THE PROFILE TO UPLOAD>" -PolicyName "<NAME FOR YOUR NEW POLICY IN INTUNE>"`
 
-You will be prompted to signin. Use an administrative account to sign in.
+You will be prompted to signin. Use an administrative account to sign in. If your are prompted for an administrative consent you should grant the consent.
 
 ## 2.4 Assign the file from Intune
 
