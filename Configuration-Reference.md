@@ -23,6 +23,39 @@ Here you can specify the encoding of the file that may get recreated by the Poli
 * Default
 * OEM
 
+### JSON configurations _(only with version 1.0.7.0 and higher)_
+#### operation
+This allows you to configure how the PolicyApplicator will treat an element within the file in case of a configuration missmatch:
+* create
+   * In case the configuration element does not exist it gets created from the policy.
+   * In case the configuration element does not match the policy it is ignored.
+* delete
+   * In case the configuration element does not exist it is ignored.
+   * In case the configuration element does exist it is deleted.
+* update
+   * In case the configuration element does not exist it is ignored.
+   * In case the configuration element does not match the policy it is reconfigured from the policy.
+* replace <em>Default</em>
+   * In case the configuration element does not exist it gets created from the policy.
+   * In case the configuration element does not match the policy it is reconfigured from the policy.
+
+#### JSONPath
+Here you can specify the path that resolves the setting in your configuration file. The path is given as a JSON-Array in the following way:
+
+`["MyObject", 0, "Value1.1"]`
+
+This path would resolve in a JSON file like follows:
+`
+{
+ "MyObject" :  [ 
+                { **"Value1.1" : "This would be resolved"**, "Value1.2" : "This would not be resolved" },
+                { "Value2" : "This would not be resolved" }
+               ]
+}
+`
+So you provide object references with a quotation and array references as integers and each element of the array is one node within the document.
+
+
 ### XML configurations
 #### operation
 This allows you to configure how the PolicyApplicator will treat an element within the file in case of a configuration missmatch:
@@ -45,7 +78,7 @@ Here you can configure namespaces for the xpath. Each namespace can be specified
 Example: prefix1&amp;#xF000;namespaceuri1&amp;#xF000;prefix2&amp;#xF000;namespaceuri2
 
 #### xpath
-Here you can specify the xpath that resolved the setting in your configuration file. You should not use complex xpath expressions.
+Here you can specify the xpath that resolves the setting in your configuration file. You should not use complex xpath expressions.
 
 Good: /element1/element2/@attribute
 
