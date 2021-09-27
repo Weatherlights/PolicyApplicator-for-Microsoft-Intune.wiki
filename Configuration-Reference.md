@@ -66,9 +66,13 @@ So you provide object references with a quotation and array references as intege
 #### Datatype
 
 With the DataType you can set as what datatype your value should be written from the registry to the json file. You can use:
-* Boolean: For true and false values.
-* Int32: For whole digits.
-* String: For text.
+* Boolean
+* Int32
+* Decimal
+* String
+
+#### value
+Enter your desired configuration value here.
 
 ### XML configurations
 #### operation
