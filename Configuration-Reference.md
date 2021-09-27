@@ -46,7 +46,8 @@ Here you can specify the path that resolves the setting in your configuration fi
 
 This path would resolve in a JSON file like follows:
 
-`{
+`
+{
  "MyObject" :  [ 
                 {
                   "Value1.1" : "This would be resolved",
@@ -57,7 +58,8 @@ This path would resolve in a JSON file like follows:
                 }
                ],
  "AnotherObject" : "This would not be resolved"
-}`
+}
+`
 
 So you provide object references with a quotation and array references as integers and each element of the array is one node within the document.
 
