@@ -30,7 +30,7 @@ Next we download the [ConversionScripts.zip](https://github.com/Weatherlights/Po
 Extract the files on your hard disk.
 
 ## 2.2 Start the conversion with powershell
-Once you extracted the files open up a powershell and run the **Convert-JSonToOMACSVTemplate.ps1** as follows:
+Once you extracted the files open up a powershell and run the [Convert-JSonToOMACSVTemplate.ps1](https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/wiki/Convert-JSonToOMACSVTemplate.ps1-usage) as follows:
 
 `.\Convert-JSonToOMACSVTemplate.ps1 -FilePath <PATH TO THE settings.json of Visual Studio Code> -PathOnTargetSystem "%APPDATA%\Code\User\settings.json" -AppName "Visual Studio Code" -AppPolicyName "settings.json NoUpdateNoTelemetry" -Context User -OutputFilePath "<PATH TO THE PROFILE TO UPLOAD>"`
 
