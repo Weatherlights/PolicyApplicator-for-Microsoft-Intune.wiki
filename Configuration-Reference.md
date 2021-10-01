@@ -93,14 +93,14 @@ This allows you to configure how the PolicyApplicator will treat an element with
 #### namespace
 Here you can configure namespaces for the xpath. Each namespace can be specified by adding the prefix and the url of the namespace seperated by &amp;#xF000;.
 
-Example: prefix1&amp;#xF000;namespaceuri1&amp;#xF000;prefix2&amp;#xF000;namespaceuri2
+Example: `prefix1&amp;#xF000;namespaceuri1&amp;#xF000;prefix2&amp;#xF000;namespaceuri2`
 
 #### xpath
 Here you can specify the xpath that resolves the setting in your configuration file. You should not use complex xpath expressions.
 
-Good: /element1/element2/@attribute
+Good: `/element1/element2/@attribute`
 
-Bad: //@attribute
+Bad: `//@attribute`
 
 #### value
 Enter your desired configuration value here.
@@ -141,4 +141,4 @@ This allows you to configure how the PolicyApplicator will treat an element with
 #### list
 Here you can specify the list entries you want your file to have. Each entry must have a unique number and the entry value seperated by &amp;#xF000;.
 
-Example: 0&amp;#xF000;EntryA&amp;#xF000;1&amp;#xF000;EntryB&amp;#xF000;2&amp;#xF000;EntryC
+Example: `0&amp;#xF000;EntryA&amp;#xF000;1&amp;#xF000;EntryB&amp;#xF000;2&amp;#xF000;EntryC`
