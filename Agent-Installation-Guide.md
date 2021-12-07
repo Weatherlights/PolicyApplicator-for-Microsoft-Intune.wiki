@@ -2,6 +2,8 @@ The PolicyApplicator Agent is used on the target system to apply the ADMX backed
 
 This guide will give you a short overview how to deploy the agent.
 
+# Install using Intune
+
 ## Get the Agent
 
 You can download the latest release from <a href="https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/releases">here</a>.
@@ -29,3 +31,9 @@ So if you go for the MSI file everything you need to do is pretty straight forwa
 5. Click next and finish to deploy the app.
 
 That is it :). Now the agent get's installed.
+
+# Install using winget
+
+You can also install the PolicyApplicator Agent by using winget.
+
+`winget install "PolicyApplicator"`
