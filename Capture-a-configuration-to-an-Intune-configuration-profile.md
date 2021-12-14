@@ -11,6 +11,7 @@ Within the conversion scripts archive you find scripts that you can use to captu
 * <strong><a href="https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/wiki/Convert-iniToOMACSVTemplate.ps1-Usage">Convert-iniToOMACSVTemplate.ps1</a></strong>: This script can be used to capture ini files.
 * <strong><a href="https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/wiki/Convert-ListToOMACSVTemplate.ps1-Usage">Convert-ListToOMACSVTemplate.ps1</a></strong>: This script can be used to capture list files.
 * <strong><a href="https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/wiki/Convert-XmlToOMACSVTemplate.ps1-Usage">Convert-XmlToOMACSVTemplate.ps1</a></strong>: This script can be used to capture xml files.
+* <strong><a href="https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/wiki/Convert-JSonToOMACSVTemplate.ps1-usage">Convert-JSonToOMACSVTemplate.ps1</a></strong>: This script can be used to capture json files.
 * <strong>Convert-simpleRegToOMACSVTemplate.ps1</strong>: This script can be used to capture a registry to structure.
 
 Besides the conversion scripts there is also:
