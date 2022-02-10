@@ -26,8 +26,9 @@ If the file looks fine note the path to the file.
 # 2. Convert the Settings
 
 ## 2.1 Download the ConversionScripts
-Next we download the [PolicyApplicator Conversion Kit](ms-windows-store://pdp/?productid=XPFFSV0VCDKTM5) from the Microsoft store or the [release page](https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/releases). Make sure you download a release that is at least version 1.0.7.x.
-Extract the files on your hard disk.
+Next we download the PolicyApplicator Conversion Kit from the Microsoft store or the [release page](https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/releases). Make sure you download the latest release.
+Extract the files on your hard disk or run the installer.
+If you used the Installer you can find the scripts at the following location: `C:\Program Files (x86)\PolicyApplicator Conversion Kit`
 
 ## 2.2 Start the conversion with powershell
 Once you extracted the files open up a powershell and run the [Convert-JSonToOMACSVTemplate.ps1](https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/wiki/Convert-JSonToOMACSVTemplate.ps1-usage) as follows:
