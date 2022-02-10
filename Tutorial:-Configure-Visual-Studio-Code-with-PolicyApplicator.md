@@ -26,7 +26,7 @@ If the file looks fine note the path to the file.
 # 2. Convert the Settings
 
 ## 2.1 Download the ConversionScripts
-Next we download the [ConversionScripts.zip](https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/releases) from the release page. Make sure you download a release that is at least version 1.0.7.x.
+Next we download the [PolicyApplicator Conversion Kit](ms-windows-store://pdp/?productid=XPFFSV0VCDKTM5) from the Microsoft store or the [release page](https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/releases). Make sure you download a release that is at least version 1.0.7.x.
 Extract the files on your hard disk.
 
 ## 2.2 Start the conversion with powershell
