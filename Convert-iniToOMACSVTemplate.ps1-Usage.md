@@ -16,7 +16,7 @@ This script can be used to capture an ini configuration to an Intune ADMX backed
 <tr>
 <td>PathOnTargetSystem</td>
 <td>string</td>
-<td>This is the path to the file on the target system. You may use envoirenment variables here in the way you use them in the cmd (So with a %-sign the beginning and at the end.</td>
+<td>This is the path to the file on the target system. You may use envoirenment variables here in the way you use them in the cmd (So with a %-sign the beginning and at the end).</td>
 <td>%APPDATA%\vlc\vlcrc</td>
 </tr>
 <tr>
