@@ -10,6 +10,25 @@ You can download the latest release from <a href="https://github.com/Weatherligh
 
 Choose the MSI file if you prefer to deploy the agent using LoB or the EXE if you prefer to deploy it using the Win32 App mechanismen.
 
+## Microsoft Store App (recommended)
+
+The easiest way to deploy the PolicyApplicator Agent is to use the Microsoft Store app (New) type in Intune. This way you will always get the latest release and automatic updates through the Microsoft Store and reduce service tasks.
+
+To deploy the App using the Microsoft Store follow these simple steps:
+
+1. Create a new app and select the app type to Microsoft Store app (New).
+<img src="https://raw.githubusercontent.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/main/Documentation/Img/Step1%20-%20Create%20Store%20App.png" alt="Store Step 1"/>
+
+2. Click on Search the Microsoft Store app (new) and search for the PolicyApplicator App from the search field. Select the PolicyApplicator entry and click the Select button.
+<img src="https://raw.githubusercontent.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/main/Documentation/Img/Step2%20-%20Search%20the%20App.png" alt="Store app Step2"/>
+
+3. Customize entries as they fit your needs and click Next to continue.
+<img src="https://raw.githubusercontent.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/main/Documentation/Img/Step3%20-%20Edit%20Details.png" alt="Step3"/>
+
+4. You can chose to assign Scope Tags or assign the app directly to a group.
+
+5. Finish the Wizard by clicking Create.
+
 ## MSI: Create a LoB App
 
 So if you go for the MSI file everything you need to do is pretty straight forward:
