@@ -57,7 +57,7 @@ Click on the profile and click Assignment to assign the policy to the group of y
 
 ![Assignment](https://raw.githubusercontent.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/main/Documentation/Img/Tutorial%20Visual%20Studio%20Code/9.%20Assignment.png)
 
-# 3. Install Policy Applicator
+# 3. Install the PolicyApplicator Agent
 Before the policy can be applied to the system the PolicyApplicator Agent needs to be installed on the machine.
 
 You can check the [Agent Installation Guide](https://github.com/Weatherlights/PolicyApplicator-for-Microsoft-Intune/wiki/Agent-Installation-Guide) to see how this is done.
